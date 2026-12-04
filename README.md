@@ -132,15 +132,15 @@ hosts 规则在进入各目标输出前，都会执行以下清洗判定：
 
 | 目标产品 | 类型 | 输出文件与订阅链接 | 标准格式与用途 |
 | --- | --- | --- | --- |
-| AdGuard Home | 黑名单 | [AdGuardHome_BlackList.txt](https://cdn.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/AdGuardHome_BlackList.txt) | `||example.com^`，域名级拦截并执行父子域精简 |
-| AdGuard Home | 白名单 | [AdGuardHome_WhiteList.txt](https://cdn.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/AdGuardHome_WhiteList.txt) | `@@||example.com^$important`，域名级放行 |
-| AdGuard | 黑名单 | [AdGuard_BlackList.txt](https://cdn.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/AdGuard_BlackList.txt) | 仅 `||` 开头的 AdGuard 标准域名网络、URL 路径和通配符规则 |
-| AdGuard | 白名单 | [AdGuard_WhiteList.txt](https://cdn.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/AdGuard_WhiteList.txt) | 仅 `@@||` 开头的 AdGuard 网络例外规则 |
-| Adblock Plus | 黑名单 | [AdblockPlus_BlackList.txt](https://cdn.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/AdblockPlus_BlackList.txt) | 仅 `||` 开头且修饰符受 ABP 支持的网络规则 |
-| Adblock Plus | 白名单 | [AdblockPlus_WhiteList.txt](https://cdn.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/AdblockPlus_WhiteList.txt) | 仅 `@@||` 开头的 ABP 网络例外规则 |
-| uBlock Origin | 黑名单 | [uBlockOrigin_BlackList.txt](https://cdn.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/uBlockOrigin_BlackList.txt) | 仅 `||` 开头并使用 uBO 标准修饰符名称的网络规则 |
-| uBlock Origin | 白名单 | [uBlockOrigin_WhiteList.txt](https://cdn.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/uBlockOrigin_WhiteList.txt) | 仅 `@@||` 开头的 uBO 网络例外规则 |
-| 浏览器扩展元素规则 | 独立合集 | [ElementRules.txt](https://cdn.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/ElementRules.txt) | 独立保存 `##`、`###`、`#@#`、AdGuard 扩展元素规则及 uBO scriptlet |
+| AdGuard Home | 黑名单 | [AdGuardHome_BlackList.txt](https://fastly.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/AdGuardHome_BlackList.txt) | `||example.com^`，域名级拦截并执行父子域精简 |
+| AdGuard Home | 白名单 | [AdGuardHome_WhiteList.txt](https://fastly.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/AdGuardHome_WhiteList.txt) | `@@||example.com^$important`，域名级放行 |
+| AdGuard | 黑名单 | [AdGuard_BlackList.txt](https://fastly.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/AdGuard_BlackList.txt) | 仅 `||` 开头的 AdGuard 标准域名网络、URL 路径和通配符规则 |
+| AdGuard | 白名单 | [AdGuard_WhiteList.txt](https://fastly.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/AdGuard_WhiteList.txt) | 仅 `@@||` 开头的 AdGuard 网络例外规则 |
+| Adblock Plus | 黑名单 | [AdblockPlus_BlackList.txt](https://fastly.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/AdblockPlus_BlackList.txt) | 仅 `||` 开头且修饰符受 ABP 支持的网络规则 |
+| Adblock Plus | 白名单 | [AdblockPlus_WhiteList.txt](https://fastly.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/AdblockPlus_WhiteList.txt) | 仅 `@@||` 开头的 ABP 网络例外规则 |
+| uBlock Origin | 黑名单 | [uBlockOrigin_BlackList.txt](https://fastly.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/uBlockOrigin_BlackList.txt) | 仅 `||` 开头并使用 uBO 标准修饰符名称的网络规则 |
+| uBlock Origin | 白名单 | [uBlockOrigin_WhiteList.txt](https://fastly.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/uBlockOrigin_WhiteList.txt) | 仅 `@@||` 开头的 uBO 网络例外规则 |
+| 浏览器扩展元素规则 | 独立合集 | [ElementRules.txt](https://fastly.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/ElementRules.txt) | 独立保存 `##`、`###`、`#@#`、AdGuard 扩展元素规则及 uBO scriptlet |
 
 纯域名和有效 hosts 会先转换为目标格式；裸域名 URL 掩码会补充 `||` 锚点；修饰符别名会转换为目标产品采用的规范名称。例如 `csdnimg.cn^*#/preview/` 会格式化为 `||csdnimg.cn^*#/preview/`。黑名单正文全部以 `||` 开头，白名单正文全部以 `@@||` 开头。元素隐藏（`##`、`###`、`#@#`）、scriptlet、纯正则、单竖线 URL 规则及无法验证的内容全部删除。
 
@@ -150,14 +150,14 @@ hosts 规则在进入各目标输出前，都会执行以下清洗判定：
 
 | 目标产品 | 类型 | Lite 订阅链接 |
 | --- | --- | --- |
-| AdGuard Home | 黑名单 | [AdGuardHome_BlackList_Lite.txt](https://cdn.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/AdGuardHome_BlackList_Lite.txt) |
-| AdGuard Home | 白名单 | [AdGuardHome_WhiteList_Lite.txt](https://cdn.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/AdGuardHome_WhiteList_Lite.txt) |
-| AdGuard | 黑名单 | [AdGuard_BlackList_Lite.txt](https://cdn.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/AdGuard_BlackList_Lite.txt) |
-| AdGuard | 白名单 | [AdGuard_WhiteList_Lite.txt](https://cdn.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/AdGuard_WhiteList_Lite.txt) |
-| Adblock Plus | 黑名单 | [AdblockPlus_BlackList_Lite.txt](https://cdn.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/AdblockPlus_BlackList_Lite.txt) |
-| Adblock Plus | 白名单 | [AdblockPlus_WhiteList_Lite.txt](https://cdn.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/AdblockPlus_WhiteList_Lite.txt) |
-| uBlock Origin | 黑名单 | [uBlockOrigin_BlackList_Lite.txt](https://cdn.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/uBlockOrigin_BlackList_Lite.txt) |
-| uBlock Origin | 白名单 | [uBlockOrigin_WhiteList_Lite.txt](https://cdn.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/uBlockOrigin_WhiteList_Lite.txt) |
+| AdGuard Home | 黑名单 | [AdGuardHome_BlackList_Lite.txt](https://fastly.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/AdGuardHome_BlackList_Lite.txt) |
+| AdGuard Home | 白名单 | [AdGuardHome_WhiteList_Lite.txt](https://fastly.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/AdGuardHome_WhiteList_Lite.txt) |
+| AdGuard | 黑名单 | [AdGuard_BlackList_Lite.txt](https://fastly.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/AdGuard_BlackList_Lite.txt) |
+| AdGuard | 白名单 | [AdGuard_WhiteList_Lite.txt](https://fastly.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/AdGuard_WhiteList_Lite.txt) |
+| Adblock Plus | 黑名单 | [AdblockPlus_BlackList_Lite.txt](https://fastly.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/AdblockPlus_BlackList_Lite.txt) |
+| Adblock Plus | 白名单 | [AdblockPlus_WhiteList_Lite.txt](https://fastly.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/AdblockPlus_WhiteList_Lite.txt) |
+| uBlock Origin | 黑名单 | [uBlockOrigin_BlackList_Lite.txt](https://fastly.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/uBlockOrigin_BlackList_Lite.txt) |
+| uBlock Origin | 白名单 | [uBlockOrigin_WhiteList_Lite.txt](https://fastly.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/uBlockOrigin_WhiteList_Lite.txt) |
 
 ### ElementRules.txt 使用说明
 
@@ -174,7 +174,7 @@ hosts 规则在进入各目标输出前，都会执行以下清洗判定：
 使用方式：
 
 1. 先订阅对应产品的网络黑名单与白名单。
-2. 浏览器扩展需要页面元素过滤时，再额外订阅 [ElementRules.txt](https://cdn.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/ElementRules.txt)。
+2. 浏览器扩展需要页面元素过滤时，再额外订阅 [ElementRules.txt](https://fastly.jsdelivr.net/gh/IMAiCool/AdGuardHome-rules@main/output/ElementRules.txt)。
 3. 该文件不适用于 AdGuard Home；AdGuard 与 uBlock Origin 会忽略自身不支持的专属语法，但不同扩展的实际支持范围可能不同。
 4. 如果扩展报告规则语法错误，应停用该元素规则订阅，或改用扩展官方提供的专用元素过滤列表。
 
@@ -236,7 +236,7 @@ print(result.output_files)
 
 ## jsDelivr 加速链接
 
-所有正式订阅链接已集中列在“输出说明”表格中。
+所有订阅链接均使用 `fastly.jsdelivr.net`，集中列在“输出说明”一节。已添加旧链接的用户，请在客户端将域名 `cdn.jsdelivr.net` 改为 `fastly.jsdelivr.net`，其余路径不变。
 
 jsDelivr 存在短暂缓存延迟。仓库更新后若未立即获取到新内容，请稍后重试。
 
