@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-03 17:33:49 +0000
+! Last modified: 2026-12-04 11:42:42 +0000
 ! Expires: 8 hours
-! Rules: 32252
+! Rules: 32254
 
 ###AC_ad
 ###AD_160
@@ -16181,6 +16181,7 @@ anoopcnair.com,askpython.com,beckernews.com,bizpacreview.com,boxingnews24.com,br
 anquan.org##.aside_profile_activity > div:first-child
 anquan.org##.gj_download
 anquan.org##.pub_side_ad
+ansembed.net##[id^="uix_"]
 ant.design###geektime
 ant.design###geektime-ads
 ant.design##.snd-ad
@@ -26398,6 +26399,7 @@ openalternative.co##div:has(> div > a[href^="/advertise"]):has(> a[target="_blan
 openalternative.co##div:has(> div > h2 > a[href="/advertise"])
 openalternative.co##div[class="relative flex max-md:order-3"]:has(a[href="/advertise"])
 openalternative.co##div[class="relative flex"]:has(a[href="/advertise"])
+openapk.net##.oa-ad
 openguessr.com##.bottomFooterAds
 openloading.com###fakeplayer
 opensourceforu.com##.opens-rollup-desktop
