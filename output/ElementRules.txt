@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-04 11:42:42 +0000
+! Last modified: 2026-12-04 22:48:26 +0000
 ! Expires: 8 hours
-! Rules: 32254
+! Rules: 32256
 
 ###AC_ad
 ###AD_160
@@ -26242,6 +26242,7 @@ nymag.com##.products-package_single
 nypost.com##.single__outbrain
 nypost.com##.widget_nypost_dfp_ad_widget
 nypost.com,pagesix.com##.billboard-overlay
+nypost.com,pagesix.com##[data-ad-target]
 nysun.com##.mr-\[-50vw\]
 nytimes.com###bottom-wrapper
 nytimes.com###top-wrapper
@@ -26845,9 +26846,9 @@ pinshan.com##.b_adv
 pinshan.com##.b_adv2
 pinshan.com##.b_taobao
 pinshan.com##.bea_adv2
-pinterest.*##[role="listitem"]:has(.rounding0_j.fullWidth_1f .subtle_1h.lineClamp_1q)
 pinterest.*##div[data-grid-item]:has([data-test-pin-id] [data-test-id^="one-tap-desktop"] > a[href^="http"][rel="nofollow"]):not(body > div)
 pinterest.com##[data-grid-item="true"]:has([data-test-id="pinrep-footer"] a[rel="nofollow"])
+pinterest.com##[role="listitem"]:has(.box_k[class^="box_k margin"] + [class^="box_k margin"] span[style="color: var(--sema-color-text-subtle);"])
 pinterest.com##a[href*="&epik="]
 pinterest.com#?#div[data-grid-item]:has(a:has-text(/(Ad|Sponsored|Sponsorisé|Gesponsert|Gesponsord|Promocionado|Patrocinado|Sponsorizzato|Sponsorowane|広告|贊助內容|赞助的 Pin 图|후원 핀|ממומן|قيد الدعم|Được tài trợ|प्रायोजित|স্পনসর করা|స్పాన్సర్ చేసారు|Спонсорований)[\u200B-\u200D\uFEFF]*$/))
 pipi.cn#@#.ad-root
@@ -30835,6 +30836,7 @@ voxelmatters.com##.rss-ads-orizontal
 vpforums.org###master1
 vpforums.org##td[align="center"][style="padding: 0px;"]
 vpforums.org#?#.ipsSideBlock.clearfix:has-text(Affiliates)
+vpnjantit.com###evo-corner
 vpnmentor.com##.side-top-vendors-wrap
 vpntierlists.com##.bottom-6
 vpntierlists.com##.mt-\[500px\]
