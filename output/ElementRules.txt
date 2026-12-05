@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-05 04:47:03 +0000
+! Last modified: 2026-12-05 16:38:46 +0000
 ! Expires: 8 hours
-! Rules: 32256
+! Rules: 32242
 
 ###AC_ad
 ###AD_160
@@ -14497,16 +14497,6 @@
 10minutemail.com,nitrome.com###banner_ad
 10minutemail.net##.leftXL
 10minutemail.net,eel.surf7.net.my###right
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com###forum_recommend
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com###pagelet_frs-aside\/pagelet\/hottopic
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com###questionnaire_bg
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com###questionnaire_contianer
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com###video_aside
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com##.bonus_forum_aside
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com##.dialogJ.umoney-promotion-dialog
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com##.dialogJmodal
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com##.thread_recommend
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com##.topic_list_box
 114la.com###Gamepng
 114la.com###dlAD1
 114la.com###dlAD2
@@ -16701,7 +16691,6 @@ baidu.com##.banner_center_adv2
 baidu.com##.bannerdown
 baidu.com##.bd-aside-ad
 baidu.com##.bds-list-ads
-baidu.com##.bottom-guide
 baidu.com##.bottom-right-dsp-ad-wrap
 baidu.com##.businessvip-wrapper
 baidu.com##.c-container.ec-container
@@ -17412,7 +17401,7 @@ bloomingdales.com##.carousel-container:has(.header-sponsored-label)
 bloomingdales.com##.sortable-grid-monetization-items
 bloomingdales.com##li.featured-item:has(.bottom-overlay-label)
 bluefacts.app###sponsor-container
-bluejaysnation.com,canucksarmy.com,coincheckup.com,dailyfaceoff.com,flamesnation.ca,lolalytics.com,oilersnation.com,theleafsnation.com,xe.com##.h-\[90px\]
+bluejaysnation.com,canucksarmy.com,coincheckup.com,dailyfaceoff.com,ffnews.com,flamesnation.ca,lolalytics.com,merchantseye.com,oilersnation.com,theleafsnation.com,tradetecheye.com,xe.com##.h-\[90px\]
 bluejaysnation.com,canucksarmy.com,dailyfaceoff.com,flamesnation.ca,oilersnation.com,theleafsnation.com###ad_sidebar_2
 bluejaysnation.com,canucksarmy.com,dailyfaceoff.com,flamesnation.ca,oilersnation.com,theleafsnation.com###box_2_300x600
 bluejaysnation.com,canucksarmy.com,dailyfaceoff.com,flamesnation.ca,oilersnation.com,theleafsnation.com###box_3_300x600
@@ -18934,6 +18923,7 @@ crypto.news##.a49292cf69626
 crypto.news##.b6470de94dc
 crypto.news##.rexas-presale
 crypto.news##.sponsored-button-group
+cryptobriefing.com##.cbr-adband
 cryptobriefing.com##.na-item.item
 cryptocompare.com##.front-page-info-wrapper
 cryptocompare.com##.item-special
@@ -20061,10 +20051,6 @@ edhrec.com##div[class^="Leaderboard_"]
 editcode.net##.fwinmask
 editcode.net##.sd > a
 editcode.net,itboth.com,itkeyword.com,ruyo.net,zhanzhangb.com##a[href*="cloud.tencent.com"]
-editpad.org###floorad-wrapper
-editpad.org##.edsec
-editpad.org##div[style="min-height: 300px;min-width: 300px"]
-editpad.org##div[style="min-width: 300px;min-height: 300px"]
 edmunds.com##.car-news-marquee
 edmunds.com##.justify-content-center:has(.exco-player)
 edmunds.com##.overflow-hidden.w-100:has(.exco-player)
@@ -20359,9 +20345,7 @@ ettoday.net##.ec_menu
 ettoday.net##.etvideo_collect_1
 ettoday.net##.top-sky
 ettoday.net##div[id^="abp"]
-etvbharat.com##div[style="min-width: 300px; min-height: 600px;"]
-etvbharat.com##div[style="min-width: 728px; min-height: 90px;"]
-etvbharat.com,flotrack.org##div[style="min-width: 300px; min-height: 250px;"]
+etvbharat.com##.gpt-ads__wrapper
 etxt.biz##.mod-cabinet__sidebar-adv
 etxt.biz##.mod-cabinet__sidebar-info
 etymonline.com##.adContainer--6CVz1
@@ -20895,7 +20879,7 @@ floridapolitics.com##.dfad
 floridasportsman.com##.content-banner-section
 floridasportsman.com##.video-detail-player
 floridianpress.com##.enhanced-text-widget
-flotrack.org##.lazy-leaderboard-container
+flotrack.org##[data-slot]
 flowus.cn##footer .swiper
 flv2mp3.by##.content-right-bar
 flyingjizz.com###adv_inplayer
@@ -25777,7 +25761,9 @@ nationalrail.co.uk##.styled__StyledAdvertContainer-sc-1gkr5jr-2
 nationalrail.co.uk##.styled__StyledFreeFormAdvertWrapper-sc-7prxab-3
 nationalrail.co.uk##.styled__StyledFreeFormAdvertWrapper-sc-7prxab-4
 nationalrail.co.uk##div[id^="ad-advert-"]
+nationalreview.com##.\[\&_div\]\:bg-bg-ads-default
 nationalreview.com##.ad-skeleton
+nationalreview.com##.bg-bg-ads-default
 nationaltoday.com##.sphinx-popup--16
 nationalworld.com##.Dailymotion__Inner-sc-gmjr3r-1
 nationalworld.com##.bfQGof
@@ -25930,6 +25916,7 @@ news.mydramalist.com##.spnsr-row
 news.net##.banner-wr
 news.net##.right-banner-wr > .right
 news.qq.com###focus-bar
+news.qq.com##.swiper[aria-label="趣玩卡片切换"]
 news.qq.com##.time > a[style="position: absolute;top: -8px;left: 296px;"]
 news.sky.com##.mpu-1
 news.sky.com##.ui-advert
@@ -25977,12 +25964,10 @@ news9live.com###left_before_story
 newsbreak.com##div[style*="position:relative;width:100%;height:0;padding-bottom:"]
 newscientist.com##.Outbrain
 newsday.com##.midPg
-newser.com###DivStoryAdContainer
 newser.com###divImageAd
 newser.com###divMobileHeaderAd
 newser.com###divNavAdFixed
 newser.com###divStoryBigAd1
-newser.com###divWhizzcoRightRail
 newser.com###headerAdSection
 newser.com##.RightRailAds
 newser.com##.TaboolaP1P2
@@ -25991,7 +25976,6 @@ newser.com##.fiavur2
 newser.com##.fs-sticky-footer
 newser.com##.fu4elsh1yd
 newser.com##div[style="min-height:398px;"]
-newser.com##div[style^="display:inline-block;width:728px;"]
 newseveryday.com###vplayer_large
 newsfirst.lk###sponsored-content-1
 newsfirst.lk##div:has(> [class*="hide_ad"])
@@ -29428,8 +29412,9 @@ techmeme.com##.ifsp
 techmeme.com##.sp_post
 technclub.com##.wbyqkx-container
 technewsworld.com###tnavad
+technical.city###button_buy_single_item_before_compare_button_click
+technical.city##.not-mobile-only
 technical.city##div[class^="banner_"]
-technical.city##div[style="padding-bottom: 20px"] > div[style="min-height: 250px"]
 technicalarp.com##.Arpian-ads
 technology.org##.techorg-banner
 technologynetworks.com##.adverts_footer_scrolling_advert
@@ -31376,6 +31361,7 @@ wncv.com##.simple-image
 woaimoon.com##div[id^="juan_"]
 woego.cn#@##topAds
 wolfsgamingblog.com##.wpa-about
+wolt.com##.wolt-sponsored
 wolt.com##div[data-test-id="MainDiscoveryContent"] li:has(> div.cb-elevated:has(button[data-test-id="AdvertisingLabel"]))
 wolt.com##div[data-test-id="SearchResultVenueSection"] li:has(> div.cb-elevated button[data-test-id="AdvertisingLabel"])
 wolt.com##ul[data-test-id="VenueVerticalListGrid"] > li:has( > div.cb-elevated button[data-test-id="AdvertisingLabel"])
