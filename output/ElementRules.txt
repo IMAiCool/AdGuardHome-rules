@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-06 04:20:41 +0000
+! Last modified: 2026-12-06 16:38:32 +0000
 ! Expires: 8 hours
-! Rules: 32242
+! Rules: 32241
 
 ###AC_ad
 ###AD_160
@@ -5105,7 +5105,6 @@
 ##.ad-banner-2
 ##.ad-banner-250x600
 ##.ad-banner-300
-##.ad-banner-300x250
 ##.ad-banner-5
 ##.ad-banner-6
 ##.ad-banner-728x90
@@ -8721,7 +8720,6 @@
 ##.advertisement-300
 ##.advertisement-300x250
 ##.advertisement-background
-##.advertisement-banner
 ##.advertisement-block
 ##.advertisement-bottom
 ##.advertisement-box
@@ -29147,6 +29145,7 @@ str8ongay.com##.aside-itempage-col
 straitstimes.com###am-widget
 straitstimes.com###below-article-thumbnails-0
 straitstimes.com##.article-ads-wrapper
+stratechery.com##.wp-image-20421
 strategicenergy.eu##.et_pb_text_inner > [href] > [src]
 streamed.pk,streamed.st,streami.su##div[role="alert"]
 streamingmedia.com##.expand
