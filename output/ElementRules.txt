@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-07 04:43:22 +0000
+! Last modified: 2026-12-07 21:03:37 +0000
 ! Expires: 8 hours
-! Rules: 32241
+! Rules: 32244
 
 ###AC_ad
 ###AD_160
@@ -20617,6 +20617,7 @@ faxingw.cn##.detailadv
 faxingw.cn##.detailgc
 faxingw.cn##.indadv1
 fcbarcelona.dk#@##article_ad
+fcjav.com,javplayer.org,pubjav.com##.mvic-ads
 fctables.com##.box-width > .hidden-xs
 fctables.com##div[style^="background:#e3e3e3;position:fixed"]
 fdc.com.cn##.yifangbanner
@@ -20938,7 +20939,7 @@ foodnetwork.com##.recipe-bigbox
 foodnetwork.com##[data-slot-type="ad_aside"]
 foodnetwork.com##[data-slot-type="ad_aside_top"]
 foodrenegade.com##.top-cta
-foodrepublic.com,hunker.com,islands.com,mashed.com,nickiswift.com,thelist.com##.raptive-video-player
+foodrepublic.com,healthdigest.com,hunker.com,islands.com,mashed.com,nickiswift.com,thelist.com##.raptive-video-player
 foodsforbetterhealth.com###text-46
 foojay.io##.sponsors-block
 fool.com###articles-incontent2
@@ -23585,7 +23586,7 @@ jav4tv.com##aside:has(.ads_300_250)
 javacodegeeks.com##div[id^="adngin-"]
 javbix.com#@#.adsleft
 javcab.com##.advt-spot
-javct.net##.player-ads-col
+javct.net,javplayer.org##.player-ads-col
 javedit.com##.sidebar_widget
 javfor.tv###smac12403o0
 javfor.tv##.banner-c
@@ -23609,6 +23610,7 @@ javlibrary.com##.bottombanner2
 javneon.tv##.pt-45 > .pb-3.pb-e-lg-40.text-center
 javplayer.com###jsVideoOverlay
 javplayer.com##.ad-box
+javplayer.org##.player-banner
 javtiful.com###showerm
 javtiful.com##.col.pb-3:has(.badge.bg-danger)
 javtiful.com##.p-0[style="margin-top: 0.45rem
@@ -27347,6 +27349,7 @@ ptbus.com,weather.com.cn###duilian
 ptonline.com##.adBlock--center-column
 ptonline.com##.adBlock--right-column
 ptonline.com##.large-horizontal-banner
+pubjav.com##.ads-player-300
 publicbooks.org##.pb_ads_widget
 publicflashing.me##div.hentry
 publichealthpolicyjournal.com##.custom-slider
