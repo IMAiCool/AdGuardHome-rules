@@ -1,6 +1,6 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-08 08:42:23 +0000
+! Last modified: 2026-12-09 01:29:45 +0000
 ! Expires: 8 hours
 ! Rules: 32250
 
@@ -13883,7 +13883,6 @@
 ##[data-d-ad-id]
 ##[data-desktop-ad-id]
 ##[data-dynamic-ads]
-##[data-ez-name]
 ##[data-freestar-ad][id]
 ##[data-id^="div-gpt-ad"]
 ##[data-identity="adhesive-ad"]
@@ -14023,6 +14022,7 @@
 ##a[href*="/yigeyuming3880.top"]
 ##a[href*="://mgzs.cdn.bcebos.com/"]
 ##a[href*=":10443/"] > img[src$="gif"]
+##a[href*=":52722/?cid="]
 ##a[href*=":7888/?register="]
 ##a[href*=":8701/?register="]
 ##a[href*="?channelCode="] > img[src*=".xyz"]
