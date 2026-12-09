@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-09 01:29:45 +0000
+! Last modified: 2026-12-09 22:48:10 +0000
 ! Expires: 8 hours
-! Rules: 32250
+! Rules: 32254
 
 ###AC_ad
 ###AD_160
@@ -16338,7 +16338,10 @@ artsy.net##.dDusYa
 artsy.net##.ePrLqP
 arydigital.tv###zzright
 arydigital.tv,barakbulletin.com##.bsac
+arynews.tv##.leaderboard-ad-container
+arynews.tv##.sidebar-ad
 arynews.tv##.tdi_103
+arynews.tv,ians.in##.add-inner
 as.com##.slider-producto
 as.com,desdelinux.net,tutiempo.net,ubunlog.com##.publi
 as.com,gokunming.com##.prom
@@ -22697,7 +22700,6 @@ iai.tv##.article-sidebar-adimage
 iai.tv##.auw--container
 iai.tv##.iai-article--footer-image
 iamgujarat.com,indiatimes.com,samayam.com,vijaykarnataka.com##.colombia
-ians.in##.add-inner
 iask.sina.com.cn###daily_topic_flnr
 iask.sina.com.cn###topic_ylzz_new
 iask.sina.com.cn##.sj_300x250
@@ -23167,6 +23169,7 @@ insidemydream.com##.afxshop
 insidus.co.za###sticky-bottom-widget
 insomnia.gr,kingsinteriors.co.uk,w3e.kanazawa-it.ac.jp#@#.adlink
 insta-stories-viewer.com##.context
+instacart.*##div:has(> [data-content-wrapper] a > picture > img[src*="display.instacart.com"][alt*="Sponsored"])
 instacart.com##.image-banner-a-9l2sjs
 instacart.com##.image-banner-a-ak0wn
 instacart.com##.shoppable-list-a-las2t7
@@ -26838,7 +26841,7 @@ pinshan.com##.b_taobao
 pinshan.com##.bea_adv2
 pinterest.*##div[data-grid-item]:has([data-test-pin-id] [data-test-id^="one-tap-desktop"] > a[href^="http"][rel="nofollow"]):not(body > div)
 pinterest.com##[data-grid-item="true"]:has([data-test-id="pinrep-footer"] a[rel="nofollow"])
-pinterest.com##[role="listitem"]:has(.box_k[class^="box_k margin"] + [class^="box_k margin"] span[style="color: var(--sema-color-text-subtle);"])
+pinterest.com##[role="listitem"]:has(.box_k[class^="box_k margin"] + [class^="box_k margin"] span[style^="color:"])
 pinterest.com##a[href*="&epik="]
 pinterest.com#?#div[data-grid-item]:has(a:has-text(/(Ad|Sponsored|Sponsorisé|Gesponsert|Gesponsord|Promocionado|Patrocinado|Sponsorizzato|Sponsorowane|広告|贊助內容|赞助的 Pin 图|후원 핀|ממומן|قيد الدعم|Được tài trợ|प्रायोजित|স্পনসর করা|స్పాన్సర్ చేసారు|Спонсорований)[\u200B-\u200D\uFEFF]*$/))
 pipi.cn#@#.ad-root
@@ -29424,6 +29427,7 @@ technical.city###button_buy_single_item_before_compare_button_click
 technical.city##.not-mobile-only
 technical.city##div[class^="banner_"]
 technicalarp.com##.Arpian-ads
+technobezz.com##.product-recommendations-widget
 technology.org##.techorg-banner
 technologynetworks.com##.adverts_footer_scrolling_advert
 technologynetworks.com##.inner_content_olp_on_site_landing_page

@@ -1,9 +1,9 @@
 ! Title: AdGuardHome-rules - uBlock Origin browser filter whitelist
 ! Syntax: uBlock Origin browser filter
 ! List type: whitelist
-! Last modified: 2026-12-09 01:29:41 +0000
+! Last modified: 2026-12-09 22:48:06 +0000
 ! Expires: 8 hours
-! Rules: 2663
+! Rules: 2665
 
 @@||*.bilivideo.com^$important
 @@||*.xmpush.xiaomi.com^$important
@@ -461,6 +461,7 @@
 @@||bam.nr-data.net^$xhr,domain=abema.tv
 @@||banki.ru/bitrix/*/advertising.block/$css
 @@||bankofamerica.com^*?adx=$1p,xhr
+@@||bankrate.com/cohesion/cohesion-latest.min.js$script,domain=bankrate.com
 @@||banma.com/statics/js/??
 @@||banmancounselling.com/wp-content/themes/banman/
 @@||banner-hiroba.com/wp-content/uploads/$image,1p
@@ -720,7 +721,7 @@
 @@||codepen.io^$generichide
 @@||codesandbox.io^$generichide
 @@||codicefl.shinystat.com/cgi-bin/getserver.cgi?$script,domain=3bmeteo.com|quotidiano.net
-@@||cohesionapps.com/cohesion/$domain=bankrate.com|frontier.com
+@@||cohesionapps.com/cohesion/cohesion-latest.min.js$domain=frontier.com
 @@||cohesionapps.com/preamp/$frame,xhr,domain=frontier.com
 @@||colamanga.com^$generichide
 @@||colatour.com.tw/webDM/*/adbanner$1p
@@ -2374,6 +2375,7 @@
 @@||torimochi.line-apps.com^|
 @@||totalvene.fi/media/yendifvideoshare/adverts/$1p
 @@||totheglory.im/pic/ttg_logo
+@@||tourism.visitorlando.com^|
 @@||toweroffantasy-global.com/events/accounttransfer/public/js/fingerprint.js$1p
 @@||townhall.com/resources/dist/js/prebid-pjmedia.js$script,domain=pjmedia.com
 @@||townwork.net/js/AppMeasurement.js$1p
