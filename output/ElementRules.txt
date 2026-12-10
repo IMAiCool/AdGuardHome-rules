@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-09 22:48:10 +0000
+! Last modified: 2026-12-10 11:36:45 +0000
 ! Expires: 8 hours
-! Rules: 32254
+! Rules: 32258
 
 ###AC_ad
 ###AD_160
@@ -19370,6 +19370,7 @@ definebabe.com##.right-sidebar
 definebabe.com##.subheader
 defkey.com##.stickyTop
 defkey.com#?#.visible-lg:has-text(Advertisement)
+delfi.lt##.banner--square
 delicious.com.au,taste.com.au##.prom-header
 delish.com##.css-3oqygl
 deliveroo.*###layout-next_category_layout_id_showcase_ads
@@ -20392,6 +20393,7 @@ euroxxx.net###block-15
 ev-database.org##.adslot_detail1
 ev-database.org##.adslot_detail2
 eva.vn#@##right_ads
+eventbrite.com##div[class*="__feedCardCell"]:has([class*="EventCardPromoted"])
 evertiq.com,mediamanager.co.za##.bnr
 everydaykoala.com,playjunkie.com##[class*="__adspot-title-container"]
 everydaykoala.com,playjunkie.com##[class*="__adv-block"]
@@ -21367,6 +21369,7 @@ gamespot.com###block-72
 gamesradar.com##.dfp-leaderboard-container
 gamesradar.com##.in-article
 gamesradar.com,kiplinger.com,livescience.com,tomshardware.com,whathifi.com##.jwplayer__widthsetter
+gamesradar.com,pcgamer.com##.bf-banner
 gamesystemrequirements.com##.act_eng
 gametower.com.tw###tableAD
 gamewatcher.com##.article_middle
@@ -26841,7 +26844,6 @@ pinshan.com##.b_taobao
 pinshan.com##.bea_adv2
 pinterest.*##div[data-grid-item]:has([data-test-pin-id] [data-test-id^="one-tap-desktop"] > a[href^="http"][rel="nofollow"]):not(body > div)
 pinterest.com##[data-grid-item="true"]:has([data-test-id="pinrep-footer"] a[rel="nofollow"])
-pinterest.com##[role="listitem"]:has(.box_k[class^="box_k margin"] + [class^="box_k margin"] span[style^="color:"])
 pinterest.com##a[href*="&epik="]
 pinterest.com#?#div[data-grid-item]:has(a:has-text(/(Ad|Sponsored|Sponsorisé|Gesponsert|Gesponsord|Promocionado|Patrocinado|Sponsorizzato|Sponsorowane|広告|贊助內容|赞助的 Pin 图|후원 핀|ממומן|قيد الدعم|Được tài trợ|प्रायोजित|স্পনসর করা|స్పాన్సర్ చేసారు|Спонсорований)[\u200B-\u200D\uFEFF]*$/))
 pipi.cn#@#.ad-root
@@ -26859,7 +26861,9 @@ pixabay.com##.show-gtty-item
 pixabay.com##[class*="cell--"]:has([role="link"]:not(a))
 pixabay.com##[class^="adsSection"]
 pixabay.com##[class^="gettySponsored"]
+pixabay.com##div:has(> div > button > div > div > img[src^="https://media.istockphoto.com/"])
 pixabay.com##div:has(> div > button):has(> div > div > [role="link"] > img)
+pixabay.com##div:has(> div > div > button > img[src^="https://media.istockphoto.com/"])
 pixabay.com##div[class*="SectionGroup"] > div:has(a[href*="sponsored_"])
 pixabay.com##div[class*="container--"] > div:not([class*="--"]):has(a[href*="sponsored_"])
 pixabay.com##div[class*="sponsoredWithResults"]
