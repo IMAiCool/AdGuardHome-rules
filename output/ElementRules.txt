@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-12 00:52:18 +0000
+! Last modified: 2026-12-12 23:25:39 +0000
 ! Expires: 8 hours
-! Rules: 32267
+! Rules: 32264
 
 ###AC_ad
 ###AD_160
@@ -5090,7 +5090,6 @@
 ##.ad-aps-wide
 ##.ad-area--pd
 ##.ad-area-small
-##.ad-area:not(.text-ad)
 ##.ad-article-breaker
 ##.ad-article-inline
 ##.ad-article-teaser
@@ -5197,7 +5196,6 @@
 ##.ad-box1
 ##.ad-box2
 ##.ad-box3
-##.ad-box:not(#ad-banner):not(:empty)
 ##.ad-box_h
 ##.ad-boxamp-wrapper
 ##.ad-boxbottom
@@ -23792,8 +23790,6 @@ jmw.com.cn##.rightCouplet
 jmw.com.cn##.top_pic
 jmw.com.cn##[class^="advertising"]
 job.inshokuten.com#@#.ad-title
-job.inshokuten.com,netmile.co.jp#@#.ad-area:not(.text-ad)
-job.inshokuten.com,sexgr.net,webbtelescope.org,websaver.ca#@#.ad-box:not(#ad-banner):not(:empty)
 jobrapido.com##.leaderboard-header-wrapper
 joebucsfan.com##.top_banner_cont
 johncodeos.com##.johnc-widget
@@ -26167,6 +26163,7 @@ noon.com#?#.swiper-slide:has-text(Sponsored)
 noon.com#?#span[class*="productContaine"]:has(div:has-text(Sponsored))
 noqreport.com#@#[href^="https://noqreport.com/"] > img
 nordot.app##.main__ad
+nordstrom.com###product-recommendations-shelf-pdp-carousel
 nordstrom.com###sponsored-carousel-sponsored-carousel
 nordstrom.com##.revjet_container
 nordstrom.com##iframe[data-revjet-options]
