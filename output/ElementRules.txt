@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-11 07:49:45 +0000
+! Last modified: 2026-12-12 00:52:18 +0000
 ! Expires: 8 hours
-! Rules: 32268
+! Rules: 32267
 
 ###AC_ad
 ###AD_160
@@ -20192,9 +20192,9 @@ empflix.com,tnaflix.com##.bannerBlock
 empflix.com,tnaflix.com##.mewBlock
 empflix.com,tnaflix.com##.nav-livesex
 empflix.com,tnaflix.com##.pause-overlay
-empireonline.com##.article_adContainer--filled__vtAYe
-empireonline.com##.article_billboard__X_edx
-empireonline.com,graziadaily.co.uk##.advertWrapper_billboard__npTvz
+empireonline.com,graziadaily.co.uk##.adContainer--inline
+empireonline.com,graziadaily.co.uk##.advertWrapper-module-scss-module__d8UN5a__billboard
+empireonline.com,graziadaily.co.uk##.article-module-scss-module__5a0vDq__billboard
 emptycharacter.com##.video-js
 en.namu.wiki,ja.namu.wiki##div[id][class]:empty
 en.numista.com###fiche_buy_links
@@ -21813,7 +21813,6 @@ grannymommy.com##.banner-on-player
 gransnet.com###rcol_lower_mpu
 gransnet.com###rcol_mpu
 graphic.com.gh##a[href^="/adverts/"]
-graziadaily.co.uk##.adContainer--inline
 graziadaily.co.uk,livefortheoutdoors.com,puzzleshq.com##.article_adContainer__qr_Hd
 greatandhra.com##.AdinHedare
 greatandhra.com##._201223_
