@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-12 23:25:39 +0000
+! Last modified: 2026-12-13 10:20:37 +0000
 ! Expires: 8 hours
-! Rules: 32264
+! Rules: 32266
 
 ###AC_ad
 ###AD_160
@@ -15957,7 +15957,7 @@ amateurfapper.com,iceporn.tv,pornmonde.com##.sources
 amateurphotographer.com###VideoAdContainer
 amateurphotographer.com##.pageskin-ads
 amateurphotographer.com,cryptoslate.com,techspot.com##.cta
-amateurphotographer.com,sherwood.news##.content-ad
+amateurphotographer.com,liquipedia.net,sherwood.news##.content-ad
 amateurphotographer.com,stuff.tv##.c-squirrel-embed
 amateurporn.me,eachporn.com##.item[style]
 amateurvoyeurforum.com##.tborder[width="99%"][cellpadding="6"]
@@ -24510,6 +24510,7 @@ linuxtopia.org##.raCloseButton
 linuxtopia.org##.sidelinks > .sidelinks
 linuxtopia.org##[src^="/includes/index.php/?img="]
 linuxtracker.org#@##adbar
+liquipedia.net##.fo-nttax-infobox-adbox
 listdle.com##.sponsored-card-bg
 listennotes.com###ln_homepage_banner
 listennotes.com###ln_side_banner
@@ -26849,7 +26850,8 @@ pinshan.com##.b_taobao
 pinshan.com##.bea_adv2
 pinterest.*##div[data-grid-item]:has([data-test-pin-id] [data-test-id^="one-tap-desktop"] > a[href^="http"][rel="nofollow"]):not(body > div)
 pinterest.com##[data-grid-item="true"]:has([data-test-id="pinrep-footer"] a[rel="nofollow"])
-pinterest.com##[role="listitem"]:has(.box_k[class^="box_k margin"] + .Flex_w .box_k[class^="box_k margin"] > .Flex_w > .FlexItem_w + .FlexItem_w):not(:has([href*="/pin/"]))
+pinterest.com##[role="listitem"]:has(.box_k.marginBottom50_1u > .Flex_w + .Flex_w):not(:has([href*="/pin/"]))
+pinterest.com##[role="listitem"]:has(.box_k.marginTop0_1u + .box_k.marginTop100_1u):not(:has([href*="/pin/"]))
 pinterest.com##a[href*="&epik="]
 pinterest.com#?#div[data-grid-item]:has(a:has-text(/(Ad|Sponsored|Sponsorisé|Gesponsert|Gesponsord|Promocionado|Patrocinado|Sponsorizzato|Sponsorowane|広告|贊助內容|赞助的 Pin 图|후원 핀|ממומן|قيد الدعم|Được tài trợ|प्रायोजित|স্পনসর করা|స్పాన్సర్ చేసారు|Спонсорований)[\u200B-\u200D\uFEFF]*$/))
 pipi.cn#@#.ad-root
