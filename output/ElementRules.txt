@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-13 10:20:37 +0000
+! Last modified: 2026-12-14 05:56:30 +0000
 ! Expires: 8 hours
-! Rules: 32266
+! Rules: 32272
 
 ###AC_ad
 ###AD_160
@@ -5090,6 +5090,7 @@
 ##.ad-aps-wide
 ##.ad-area--pd
 ##.ad-area-small
+##.ad-area:not(.ad-box, .text-ad)
 ##.ad-article-breaker
 ##.ad-article-inline
 ##.ad-article-teaser
@@ -5652,7 +5653,7 @@
 ##.ad-placeholder-leaderboard
 ##.ad-placeholder-wrapper
 ##.ad-placeholder-wrapper-dynamic
-##.ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox)
+##.ad-placeholder:not(#detect,
 ##.ad-placeholder__inner
 ##.ad-placement-left
 ##.ad-placement-right
@@ -14700,7 +14701,7 @@
 18comic.ink,18comic.org,18comic.vip,comic18j-ada.work#?#div[data-group]:-abp-has(> .group-notice)
 18porn.sex,18teensex.tv,429men.com,4kporn.xxx,4wank.com,alotporn.com,amateur8.com,amateurporn.co,amateurporn.me,bigtitslust.com,camwhores.tv,danude.com,daporn.com,epicgfs.com,fapnow.xxx,fpo.xxx,freeporn8.com,fuqer.com,gayck.com,hentai-moon.com,hentai0day.com,heroero.com,hoes.tube,intporn.com,japaneseporn.xxx,javwind.com,jizzberry.com,mmshub.online,multi.xxx,onlyhentaistuff.com,porndr.com,sexjav.tv,sextubespot.com,sortporn.com,tabootube.xxx,trueamateurporn.org,vilevideos.com,watchmygf.xxx,watchporn.to,xcavy.com,xgroovy.com,xmateur.com,xxxshake.com##.table
 18porn.sex,anyporn.com,area51.porn,bigtitslust.com,eachporn.com,fapster.xxx,fpo.xxx,freeporn8.com,hentai-moon.com,hentai0day.com,its.porn,izlesimdiporno.com,mmshub.online,pervertslut.com,porngem.com,pornmeka.com,porntop.com,sexvid.xxx,sortporn.com,tktube.com,uiporn.com,xhamster.com##.sponsor
-18teensex.tv,3movs.xxx,adultdeepfakes.com,babesmachine.com,chaturbate.com,daftporn.com,fboomporn.com,freepornpicss.com,gramateurs.com,happysex.ch,hdtube.porn,its.porn,kawaiihentai.com,milffox.com,oldies.name,paradisehill.cc,playporngames.com,playsexgames.xxx,playvids.com,porngames.com,private.com,submittedgf.com,teenextrem.com,video.laxd.com,vikiporn.com,vjav.com,watchhentaivideo.com,waybig.com,xbabe.com,xcum.com,xnudepics.com,youcanfaptothis.com,yourdailygirls.com,youx.xxx##.banner
+18teensex.tv,3movs.xxx,adultdeepfakes.com,babesmachine.com,chaturbate.com,daftporn.com,freepornpicss.com,gramateurs.com,happysex.ch,hdtube.porn,its.porn,kawaiihentai.com,milffox.com,oldies.name,paradisehill.cc,playporngames.com,playsexgames.xxx,playvids.com,porngames.com,private.com,submittedgf.com,teenextrem.com,video.laxd.com,vikiporn.com,vjav.com,watchhentaivideo.com,waybig.com,xbabe.com,xcum.com,xnudepics.com,youcanfaptothis.com,yourdailygirls.com,youx.xxx##.banner
 1905.com##.mobile_ad_promote
 1905.com##.zx-pic
 1905.com##.zx-small-pic
@@ -15404,8 +15405,8 @@
 7k7k.com##.page-right-side-btns-img-link
 7k7k.com##.pendant
 7mmtv.sx##.player-overlay
-7mmtv.sx,7tv045.com,7tv047.com##.a-d-block
-7mmtv.sx,7tv045.com,7tv047.com##.set_height_250
+7mmtv.sx,7tv047.com##.a-d-block
+7mmtv.sx,7tv047.com##.set_height_250
 7x7n.com##.down_load_1
 7x7n.com##.down_load_2
 80.lv##[class*="BrndngBigPrm_"]
@@ -15468,6 +15469,7 @@
 91porna.com##.checkNum[target="_blank"]:not([href*="91porna.com"])
 91porna.com##.dx-banner-item
 91porna.com##.h-full.swiper
+91porna.com##.ssp-layout
 91porna.com,json.cn,pianyuan.org,qixingquan.com##.modal-backdrop
 91wenmi.com###xiezuo
 91wenmi.com###xzsp
@@ -15652,7 +15654,6 @@ adspecials.us,ajanlatok.hu,akcniletak.cz,catalogosofertas.cl,catalogosofertas.co
 adswikia.com,arcadepunks.com,freemalaysiatoday.com,landandfarm.com,pointblanknews.com,radiotoday.com.au,rsbnetwork.com,runt-of-the-web.com,rxresource.org,techworldgeek.com##.header-banner
 adtunes.com#@##ad_thread_first_post_content
 adult-sex-games.com###skyscraper
-adultcomixxx.com##[href^="https://join.hentaisex3d.com/"]
 adultdvdempire.com##a[href*="?partner_id="][href*="&utm_"]
 adultfilmdatabase.com,analegg.com,animeidhentai.com,babeforums.org,camvideos.tv,camwhores.tv,coomer.st,erothots.co,f95zone.to,familypornhd.com,fritchy.com,gifsauce.com,hentai2read.com,hotpornfile.org,hpjav.com,imagebam.com,imgbox.com,imgtaxi.com,kemono.cr,muchohentai.com,myporn.club,official.coomer.com.co,pandamovies.pw,planetsuzy.org,porntrex.com,pussyspace.com,sendvid.com,sextvx.com,simpcity.cr,socialmediagirls.com,thefappeningblog.com,vintage-erotica-forum.com,vipergirls.to,xfantazy.com##a[href*="theporndude.com"]
 adultgamescollector.com,adultgamesworld.com,porngames.tv###slideApple
@@ -18765,7 +18766,7 @@ coolors.co#?#a:has(div:last-child:has-text(Hide))
 coolpc.com.tw##TD[onclick="cancelBubble()"]
 coomer.st,kemono.cr,official.coomer.com.co,pics-x.com,urlgalleries.net,xfreehd.com##.ad-container
 copart.com#@#.adscontainer
-copilot.com,copilot.microsoft.com##div[aria-live="polite"][aria-atomic="true"]:has(span[data-ad-part="title"])
+copilot.com,copilot.microsoft.com##div[data-testid="lastChatMessage"] + div[aria-live="polite"][aria-atomic="true"]
 copilot.microsoft.com##.b_ad
 copilot.microsoft.com##div[data-testid="ads-card"]
 copyfuture.com#?#.tabbable > div:-abp-contains(宝红)
@@ -20808,7 +20809,6 @@ fireload.com#@#.ads-mobile
 firmwarefile.com###spon
 firstforwomen.com##.article-content__sponsored_tout_ad___1iSJm
 firstforwomen.com##div[class^="article-content__www_ex_co_video_player_"]
-firstincest.com,hentaienglish.com,hentaiporno.xxx,hentaitk.com##.ays-pb-modals
 firstpost.com##.bn-add
 firstpost.com##.mblad
 firstpost.com##.newadd
@@ -21436,8 +21436,6 @@ gasaq.com##.guanggao_ime_big
 gasbuddy.com###divSky
 gate.baidu.com,m.baidu.com###container
 gault-millau.nl,gaultmillau.be,gaultmillau.lu##.off-brand
-gay-streaming.com,gayvideo.me##.sgpb-popup-dialog-main-div-wrapper
-gay-streaming.com,gayvideo.me##.sgpb-popup-overlay
 gay.bingo##.ad-w
 gay.bingo##.adv-wrapper
 gay.bingo##.player-section__ad-b
@@ -21467,6 +21465,8 @@ gays-cruising.com##.m-row.h_335
 gays-cruising.com##.w-100.h_250
 gayvegas.com###background
 gayvegas.com,geekhistory.com,looktothestars.org,nintandbox.net,plurk.com,thebarentsobserver.com,tolonews.com,torquenews.com,webtor.io##.adsense
+gayvideo.me##.sgpb-popup-dialog-main-div-wrapper
+gayvideo.me##.sgpb-popup-overlay
 gazette.com##.tnt-section-sponsored
 gbnews.com##.ad--billboard
 gbnews.com##.sticky-banner-wrapper
@@ -22301,6 +22301,7 @@ hentaicity.com##.detail-side-bnr
 hentaicomics.pro##.single-portfolio:has(.xxx-banner)
 hentaicovid.com##div[class^="banner-"]
 hentaidude.xxx##.ai_widget
+hentaienglish.com,hentaiporno.xxx,hentaitk.com##.ays-pb-modals
 hentaiff.com###overplay
 hentaiff.com##div[id^="teaser"]
 hentaiforce.net##.hf-btn-special
@@ -22752,6 +22753,7 @@ icons8.com##.carbon-card-ad__loader
 icourse163.org##.promotion-banner-wrapper
 icourse163.org#@#.sns-link
 id97.cc##.fed-part-case > a
+idropnews.com##.ad-box
 idropnews.com##.floatfixAd
 idropnews.com##.ga-banner
 idropnews.com##.post_sponsorship
@@ -23632,7 +23634,6 @@ javtiful.com##.p-0[style="margin-top: 0.45rem
 javtiful.com##.v3sb-box
 javtorrent.me##div[style^="width:728px; height: 90px;"]
 javtrailers.com###popunderLinkkkk
-javur.com##.ad-h250
 javvr.net##.jplayerbutton
 javxxx.me##.video-img:has(>
 javynow.com##.banner-player
@@ -23790,6 +23791,7 @@ jmw.com.cn##.rightCouplet
 jmw.com.cn##.top_pic
 jmw.com.cn##[class^="advertising"]
 job.inshokuten.com#@#.ad-title
+job.inshokuten.com,netmile.co.jp#@#.ad-area:not(.ad-box, .text-ad)
 jobrapido.com##.leaderboard-header-wrapper
 joebucsfan.com##.top_banner_cont
 johncodeos.com##.johnc-widget
@@ -24020,6 +24022,9 @@ kickasstorrents.to##a[href^="/download/"]
 kids-in-mind.com##.AdvallyContainer
 kids-in-mind.com#?#.et_pb_code_inner:has-text(advertisement)
 kidspot.com.au##.secondary-video
+kiiitv.com##.old-ad
+kiiitv.com##.old-taboola
+kiiitv.com##.old-universal-ad
 kijiji.ca##.adChoices-804693302
 kijiji.ca##.gqNGFh
 kijiji.ca##.jOwRwk
@@ -26471,7 +26476,7 @@ out.com#@#div[id^="dfp-ad-"]
 outinthepaddock.com.au#@#.topads
 outlook.live.com##.__Microsoft_Owa_MessageListAds_ListView_templates_cs_x
 outlook.live.com##[data-message-ad-id="MessageAdKeyOutlookUpSell0"]
-outlook.live.com##div[role="complementary"][data-skip-link-name][id] div[id*="-"]:has(> div:not([class]) > div[class] img[src$="/images/ads-olk-icon.png"])
+outlook.live.com##div[role="complementary"][data-skip-link-name][id] div[id*="-"]:has(> div:not([class]) > div[class] img[src*="/images/ads-olk-"])
 outlookindia.com##.ad_unit_728x90
 outlookindia.com##.in-house-banner1
 outlooktraveller.com###olkoverdiv
@@ -26910,6 +26915,7 @@ pixiv.net##div.relative > div.flex > div.w-full:has(a[href^="https://pixon.ads-p
 pixiv.net##div[class^="sc-"]:has(> [style^="display"][style*="468px;"][style*="60px"])
 pixiv.net##div[style="font-size: 0px;"] a[target="premium_noads"]
 pixiv.net##div[style="height: 540px; opacity: 1;"]
+pixiv.net##div[style^="height: calc"][style$="max-height: 345px;"]
 pixiv.net##li.overflow-hidden:has(> .pt-0 > [style$="width: 300px; height: 250px;"])
 pixiv.net##section:has(> div > div > iframe[name="illusttop_appeal"])
 pixiv.net#@#.ad-footer
