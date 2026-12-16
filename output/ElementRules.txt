@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-15 04:06:41 +0000
+! Last modified: 2026-12-16 03:16:09 +0000
 ! Expires: 8 hours
-! Rules: 32272
+! Rules: 32276
 
 ###AC_ad
 ###AD_160
@@ -10041,6 +10041,7 @@
 ##.dcmads
 ##.dd-ad
 ##.dd-ad-container
+##.dd-dialog-wrapper .response__promoted
 ##.ddd.ng-star-inserted
 ##.deckAd
 ##.deckads
@@ -16216,6 +16217,7 @@ apk.tw#@#.ad300
 apk.tw#@#.google_ad
 apkaward.com##.bidgear728
 apkaward.com##.btcccc
+apkcombo.com##.ak-ad
 apkcombo.com##.calc-container
 apkcombo.com##.diseanmevrtt
 apkcombo.com##[style="margin-bottom: 10px; max-height: 260px; min-height: 260px; overflow: hidden"]
@@ -25792,7 +25794,9 @@ nationalworld.com##.bfQGof
 nationalworld.com,scotsman.com##.dmpu-item
 nationtalk.ca##.partner-slides
 nationthailand.com##.ads-billboard
+nationthailand.com##.ads-inarticle-1
 nationthailand.com##.ads-inarticle-2
+nationthailand.com##.ads-sticky-1
 nationthailand.com##.light-box-ads
 nativeplanet.com##span[class^="oiad-txt"]
 natlawreview.com##.\#div\.block-native_bf
