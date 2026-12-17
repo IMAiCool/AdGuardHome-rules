@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-17 03:35:00 +0000
+! Last modified: 2026-12-17 14:41:05 +0000
 ! Expires: 8 hours
-! Rules: 32280
+! Rules: 32281
 
 ###AC_ad
 ###AD_160
@@ -28156,6 +28156,7 @@ sblunwen.com##.c11
 sbnation.com##[data-concert="medium_rectangle_variable"]
 sbs.com.au##.ArticleBodyAdContainer-module__VCvGGa__articleAdPositioning
 sbs.com.au##.MuiBox-root:has(> .desktop-ads)
+sbs.com.au,thepointsguy.com,wikily.gg##[aria-label="Advertisement"]
 sbstatesman.com##div[id^="sbsta-"]
 sc115.com##script + a
 scalemates.com##.bwx.hrspb
@@ -29859,7 +29860,6 @@ thepiratebay3.to##.download_buutoon
 thepointsguy.com##.cardWidget
 thepointsguy.com##.favorite-cards
 thepointsguy.com##.showBb
-thepointsguy.com,wikily.gg##[aria-label="Advertisement"]
 thepopverse.com##.autoad
 theportalist.com##.right_rail_add
 theportugalnews.com##.banners-250
@@ -31363,6 +31363,7 @@ winscp.net##.promo-block
 winshang.com##.ggwrap
 winwin7.com##.xzbox-lf
 wionews.com##.ads_adsBlock__8hCp1
+wionews.com##div[class*="_adsBlock"]
 wired.com##.MobileProductCardOuter-kMqsSf
 wired.com##.should-hold-space
 wired.com##[data-testid="cne-interlude-container"]
