@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-16 18:28:59 +0000
+! Last modified: 2026-12-17 03:35:00 +0000
 ! Expires: 8 hours
-! Rules: 32279
+! Rules: 32280
 
 ###AC_ad
 ###AD_160
@@ -18738,6 +18738,7 @@ contactform7.com##.cf7com-bsa-zone
 content.techgig.com##.first-arti-banner
 content.techgig.com##.top-banner-bx
 contents.internet.apps.samsung.com##.page-bar
+controllerstech.com,simpleflying.com##a[rel*="sponsored"]
 convars.com##.da14
 conversanttraveller.com###text-39
 conversanttraveller.com###widget_sp_image-28
@@ -21649,6 +21650,7 @@ github.com##a[href="http://gk.link/a/103EK"]
 github.com##a[href="https://start.aliyun.com/"]
 github.com##a[href^="https://cloud.tencent.com/redirect."] > img
 github.com##a[href^="https://openwrite.cn/"]
+github.com##div[data-ccr-holiday-offer-card]
 giveawayoftheday.com##.center_ab
 giveawayoftheday.com,informer.com##.top_ab
 givemesport.com##.w-promotion-offer
@@ -23181,6 +23183,7 @@ insidus.co.za###sticky-bottom-widget
 insomnia.gr,kingsinteriors.co.uk,w3e.kanazawa-it.ac.jp#@#.adlink
 insta-stories-viewer.com##.context
 instacart.*##div:has(> [data-content-wrapper] a > picture > img[src*="display.instacart.com"][alt*="Sponsored"])
+instacart.*##li[data-index]:has(> div[data-item-card] pv-tag)
 instacart.com##.image-banner-a-9l2sjs
 instacart.com##.image-banner-a-ak0wn
 instacart.com##.shoppable-list-a-las2t7
@@ -26859,11 +26862,9 @@ pinshan.com##.b_adv
 pinshan.com##.b_adv2
 pinshan.com##.b_taobao
 pinshan.com##.bea_adv2
-pinterest.*##div[data-grid-item]:has([data-test-pin-id] [data-test-id^="one-tap-desktop"] > a[href^="http"][rel="nofollow"]):not(body > div)
 pinterest.com##[data-grid-item="true"]:has([data-test-id="pinrep-footer"] a[rel="nofollow"])
 pinterest.com##[role="listitem"]:has(.box_k.marginBottom50_1u > .xsDisplayFlex_k + .xsDisplayFlex_k):not(:has([href*="/pin/"]))
 pinterest.com##[role="listitem"]:has([class="box_k"] + [class="box_k marginTop100_1u"]):not(:has([href*="/pin/"]))
-pinterest.com##a[href*="&epik="]
 pinterest.com#?#div[data-grid-item]:has(a:has-text(/(Ad|Sponsored|Sponsorisé|Gesponsert|Gesponsord|Promocionado|Patrocinado|Sponsorizzato|Sponsorowane|広告|贊助內容|赞助的 Pin 图|후원 핀|ממומן|قيد الدعم|Được tài trợ|प्रायोजित|স্পনসর করা|స్పాన్సర్ చేసారు|Спонсорований)[\u200B-\u200D\uFEFF]*$/))
 pipi.cn#@#.ad-root
 piraproxy.app###vpnBarUR99472
@@ -28492,7 +28493,6 @@ simpcity.cr##.blockitsowereplaceit
 simpcity.cr##.prm-wrapper
 simpleflying.com##.ad-zone
 simpleflying.com##.an-injected
-simpleflying.com##a[rel*="sponsored"]
 simply-hentai.com##.superbanner
 simracingsetup.com##.ad-fixed-bottom
 simracingsetup.com##.cta-box
@@ -31330,6 +31330,7 @@ wikiwand.com##.article_footerStickyAd__wvdui
 wikiwand.com##.article_sectionAd__rMyBc
 wikiwand.com##.content_headerAd__USjzd
 wikiwand.com##.video-ad
+wikiwand.com##.ww-ad-space
 wikiwand.com##div[class^="footer_wrapper"]:has(> div[class^="wrapper_wrapper"] > div[class^="wrapper_cta"])
 wikiwand.com##div[class^="wrapper_wrapper"]:has(> div[class^="wrapper_cta"])
 wikiwand.com##div[class^="wrapper_wrapper"]:has(> div[id^="ezoic-pub-ad"])
