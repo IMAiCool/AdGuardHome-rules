@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-18 14:28:22 +0000
+! Last modified: 2026-12-19 02:46:09 +0000
 ! Expires: 8 hours
-! Rules: 32289
+! Rules: 32290
 
 ###AC_ad
 ###AD_160
@@ -22443,6 +22443,7 @@ hlsloader.com##.text-center > span[style="opacity:0.7;font-size:x-small"]
 hltv.org##.gen-firstcol-box
 hltv.org##.kgN8P9bvyb2EqDJR
 hltv.org##.mid-container
+hltv.org##body[data-href] {background-image:none;}
 hltv.org##csmoney-skins-widget
 hmanga.world##.v-alert--variant-outlined
 hnntube.com##.jumbotron
