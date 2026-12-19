@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-19 13:39:54 +0000
+! Last modified: 2026-12-19 19:22:57 +0000
 ! Expires: 8 hours
-! Rules: 32291
+! Rules: 32292
 
 ###AC_ad
 ###AD_160
@@ -191,6 +191,7 @@
 ###ZAML
 ###Zi_ad_a_H
 ###\31 280_adv
+###__nuxt img[decoding="async"][loading="eager"][src^="data"]
 ###aad-header-1
 ###aad-header-2
 ###aad-header-3
@@ -3254,6 +3255,7 @@
 ###lt-ad-radio
 ###m-banner-bannerAd
 ###magneturlpost + .movie + .movie[style="padding:12px; margin-top:15px"]
+###main
 ###main > .nv-ad
 ###main-ad
 ###main-advert
@@ -14320,7 +14322,6 @@
 ##aside[aria-label="retailmedia.complimentarySponsored"]
 ##aside[id^="adrotate_widgets-"]
 ##atf-ad-slot
-##body >
 ##body > .app +
 ##body > .dbfh
 ##body > .zdhf
@@ -14328,7 +14329,6 @@
 ##body > div[style$=";background:
 ##body > div[style=" max-width:990px; margin:0 auto;"] > a[target="_blank"]
 ##body > div[style="display:none;"] + div[style="display:none;"] + div[id][class][style^="background-color:"]
-##body > meta[name="robots"] + script +
 ##body > noscript +
 ##body.page > .popup
 ##body[onload*="u()"] >
@@ -19762,7 +19762,7 @@ downforeveryoneorjustme.com###asurion
 downforeveryoneorjustme.com###bsa
 downforeveryoneorjustme.com###carbonDiv
 downforeveryoneorjustme.com#?#.relative.bg-white:has-text(PolyBuzz)
-downforeveryoneorjustme.com,eupersonalfinance.eu,useragents.me##a[rel="sponsored"]
+downforeveryoneorjustme.com,eupersonalfinance.eu,majorgeeks.com,useragents.me##a[rel="sponsored"]
 downg.com##.Gs_d[href$=".exe"]
 downg.com##.download-list:first-child
 downhot.com##.guans
@@ -21661,7 +21661,7 @@ gizbot.com##.oiadv
 gizbot.com,goodreturns.in,inc.com##div[style^="min-height: 250px"]
 gizchina.com##[id^="slot"]
 gizmodo.com##.min-h-\[1000px\]
-gizmodo.com,headlinesplus.com,lgbtqnation.com,space.com##.aspect-video
+gizmodo.com,headlinesplus.com,lgbtqnation.com,mycoloradoparks.com,space.com##.aspect-video
 gizmodo.com,kotaku.com##.lg\:min-h-\[300px\]
 gizmodo.com,kotaku.com##.od-wrapper
 gizmodo.com,kotaku.com##.widget_keleops-ad
@@ -25623,6 +25623,7 @@ myanimelist.net##[src*="/c/img/images/event/"]
 mybanktracker.com###article-content > .lazyloaded
 mybib.com###footer > div
 mybroadband.co.za##.box-sponsored
+mycoloradoparks.com##.pt-header-offset
 mycq.qq.com##div[style^="width:960px;"]
 myday.com.tw##.myday_ad_950
 myday.com.tw##.myday_ad_left
