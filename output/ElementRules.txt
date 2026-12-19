@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-19 02:46:09 +0000
+! Last modified: 2026-12-19 13:39:54 +0000
 ! Expires: 8 hours
-! Rules: 32290
+! Rules: 32291
 
 ###AC_ad
 ###AD_160
@@ -20722,6 +20722,7 @@ filmibeat.com,gizbot.com,oneindia.com##ul > li:has(> div[id^="taboola-mid-home-s
 filtercams.com###bannerFC
 fimfiction.net##.sponsor-reminder
 final-fantasy.cc#@#.ad_left
+finance.biggo.com##.AdSlot_container__FaFmg
 finance.ifeng.com###box_img
 finance.ifeng.com##.lccs
 finance.ifeng.com##.sConRbox
