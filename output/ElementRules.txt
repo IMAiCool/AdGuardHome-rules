@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-20 13:51:10 +0000
+! Last modified: 2026-12-20 19:40:18 +0000
 ! Expires: 8 hours
-! Rules: 32298
+! Rules: 32303
 
 ###AC_ad
 ###AD_160
@@ -17890,6 +17890,8 @@ cars.mitula.ae#@#.adsList
 carsales.com.au##.iompba0.iompba3:has(> .iompba0.iompba3[style="min-height: 90px;"] > div[data-targeting-pos="multibanner_1"])
 carsales.com.au##.page-header
 carsauce.com##.ad-holder
+carsauce.com##.gam-ad-responsive
+carsauce.com##[style="min-height: 250px; height: 250px;"]
 carscoops.com##.in-asd-content
 carscoops.com,gadgethacks.com,notus.org##.ad-placement
 carscoops.com,younghollywood.com##._ap_apex_ad
@@ -19010,6 +19012,7 @@ csshello.com###topgg
 cssmoban.com##.btn-host
 cssmoban.com##.page-banner
 csst.at##.max-h-48
+csst.at##a[href^="/go/"]
 csstats.gg###faceit-banner
 ctanet.cn##a[href*="/GoTo.asp?ID="] > img
 ctbids.com##.home-bottom-ad-container
@@ -24284,6 +24287,8 @@ law360.com##[style="width:100%;display:flex;justify-content:center;background-co
 lawandcrime.com##.promo-unit
 lawandcrime.com,mediaite.com##.o-promo-unit
 lawandcrime.com,mediaite.com##.sidebar-hook
+lawcommentary.com##.lg\:h-\[300px\]
+lawcommentary.com##.placements-fade-in
 laweekly.com##.law_center_ad
 lawinsider.com##.section-inline-partner-ad
 lawtv.com.cn##div[style=" width:664px; height:260px;  margin-top:10px;"]
