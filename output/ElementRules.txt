@@ -1,6 +1,6 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-20 02:27:54 +0000
+! Last modified: 2026-12-20 13:51:10 +0000
 ! Expires: 8 hours
 ! Rules: 32298
 
@@ -191,7 +191,7 @@
 ###ZAML
 ###Zi_ad_a_H
 ###\31 280_adv
-###__nuxt img[decoding="async"][loading="eager"][src^="data"]
+###__nuxt img[decoding="async"][loading="eager"][src*="gif"]
 ###aad-header-1
 ###aad-header-2
 ###aad-header-3
