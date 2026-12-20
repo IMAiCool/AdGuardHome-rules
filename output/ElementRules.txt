@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-19 19:22:57 +0000
+! Last modified: 2026-12-20 02:27:54 +0000
 ! Expires: 8 hours
-! Rules: 32292
+! Rules: 32298
 
 ###AC_ad
 ###AD_160
@@ -26302,6 +26302,8 @@ ofansleaks.com##.happy-footer-mobile
 ofansleaks.com##.happy-related-videos-mobile
 offcn.com###offcn_yx
 offcn.com##.jlstc
+offframe.com##.newspaper-ad-midscroll
+offframe.com##.newspaper-ad-topscroll
 officedepot.com###PromoteIqCarousel
 officedepot.com##.od-col:has(.od-product-card-region-colors-sponsored)
 officedepot.com##.od-search-criteo-banner-ads__siderail
@@ -30928,6 +30930,7 @@ wallapop.com##[class*="__topSky"]
 wallapop.com##article[class^="retrieval-item-card-module_RetrievalItemCard"]:has(span[class^="retrieval-item-card-module_RetrievalItemCard__promoted"])
 wallapop.com##div:has(> article[class*="RetrievalItemCard"] [class*="RetrievalItemCard__highlighted"])
 wallapop.com##div[class^="search-page_SearchPage__topSky_"]
+wallapop.com##section:has(> article [class*="_RetrievalItemCard__highlighted"])
 wallapop.com##section[class*="_adSlot_"]
 wallethacks.com###custom_html-18
 walletinvestor.com##.sticky-footer-content
@@ -31696,6 +31699,9 @@ xiazaizhijia.com##.down_list
 xiebruce.top###ai_widget-2
 xifanacg.com##.head-more-a ~ .swiper-slide
 ximalaya.com##.dl-pc
+ximitimes.com##.ads_ads
+ximitimes.com##.bottom_fixad
+ximitimes.com##.featuredb_ad
 xineurope.com###qmenu_menu + .wp
 xineurope.com##.adft
 xing.com##article[data-qa="disco-updates-video-ad"]
