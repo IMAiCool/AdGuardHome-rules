@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-22 04:26:12 +0000
+! Last modified: 2026-12-22 15:20:39 +0000
 ! Expires: 8 hours
-! Rules: 32310
+! Rules: 32312
 
 ###AC_ad
 ###AD_160
@@ -1355,6 +1355,7 @@
 ###adsLREC
 ###adsLeft
 ###adsLinkFooter
+###adsMiddle
 ###adsMobileFixed
 ###adsMpu
 ###adsPanel
@@ -17862,7 +17863,7 @@ carbuzz.com##.cb-video-ad-block
 carbuzz.com,screenrant.com#@#.ad-zone-container
 carbuzz.com,screenrant.com#@#.w-adsninja-video-player
 carbuzz.com,screenrant.com,xda-developers.com#@#.ad-current
-carcomplaints.com,dolldivine.com,entrepreneur.com,interglot.com,news18.com,pricespy.co.nz,sourcedigit.com,telegraphindia.com##.adbox
+carcomplaints.com,dolldivine.com,entrepreneur.com,interglot.com,news18.com,pricespy.co.nz,skylinewebcams.com,sourcedigit.com,telegraphindia.com##.adbox
 cardealermagazine.co.uk##.desktop
 careerindia.com##.cmscontent-top
 careerindia.com,oneindia.com##.inhouse-content
@@ -31465,6 +31466,7 @@ workercn.cn#@#.ad_main
 workhouses.org.uk###inner-top-ad
 worldarchitecture.org##.adv1WA1440
 worldarchitecture.org##.adv2WA1440
+worldcam.eu##.adv-webcam-wrapper
 worldcrunch.com###wc_leaderboard
 worldcrunch.com##.newspack-placeholder
 worldpopulationreview.com##.h-64
