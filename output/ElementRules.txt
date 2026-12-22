@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-21 17:18:25 +0000
+! Last modified: 2026-12-22 04:26:12 +0000
 ! Expires: 8 hours
-! Rules: 32304
+! Rules: 32310
 
 ###AC_ad
 ###AD_160
@@ -18721,7 +18721,7 @@ computer.org##.ad-area
 computerweekly.com##.content-continues
 computerweekly.com##.pro-downloads-home
 computerweekly.com,techtarget.com,theserverside.com##.cls-hlb-wrapper-desktop
-computips.org,techlife.com,technipages.com,tennews.in###text-5
+computips.org,techlife.com,technipages.com,tennews.in,voiceoverherald.com###text-5
 conandaily.com,gamersocialclub.ca,hawaiireporter.com,michaelsavage.com##.wpa
 conjugacao-de-verbos.com,conjugacion.es,die-konjugation.de,the-conjugation.com###header_pub
 consequence.net##.ad-min-height-600
@@ -26360,6 +26360,7 @@ oneindia.com##.one-ad
 oneindia.com##ul > li:has(> div[class^="adg_"])
 oneinstack.com##.sidebar > .widget:last-child
 oneinstack.com##.w-ad
+onejailbreak.com##div[id^="slot-in-article-"]
 oneplusbbs.com,wstx.com,xiaot.com###diy4
 online-calculator.org##div[style^="min-height:90px"]
 online-image-editor.com,thehindu.com,watcher.guru##.add
@@ -30468,6 +30469,8 @@ twitch.tv##.stream-display-ad__wrapper
 twitch.tv##.video-player--stream-display-ad_lower-third {height:100%
 twitch.tv##[data-test-selector="sda-wrapper"]
 twitch.tv##button[aria-label="Learn more about this ad"]
+twitter-kentei-2026.pages.dev#@#.adbox
+twitter-kentei-2026.pages.dev#@#.adtop
 twitter.com,x.com##.promoted-account
 twitter.com,x.com##.stream-item-group-start[label="promoted"]
 twitter.com,x.com##.tweet:has(.promo)
@@ -30864,6 +30867,9 @@ vocm.com###leaderboard-area
 vocm.com##.nccBigBox
 vodacomsoccer.com##.widget-ad-block
 vogue.com.au##.dYmYok
+voiceoverherald.com##.ves-hdr
+voiceoverherald.com##.vesad
+voiceoverherald.com##.vrds-widget
 volcore.xyz##.avd1
 volcore.xyz##.avd2
 vortexscans.org##a[href*="https://toffee.ai/"]
