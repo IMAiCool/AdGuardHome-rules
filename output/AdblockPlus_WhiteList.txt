@@ -2,9 +2,9 @@
 ! Title: AdGuardHome-rules - Adblock Plus browser filter whitelist
 ! Syntax: Adblock Plus browser filter
 ! List type: whitelist
-! Last modified: 2026-12-23 20:56:54 +0000
+! Last modified: 2026-12-24 03:45:35 +0000
 ! Expires: 8 hours
-! Rules: 2665
+! Rules: 2668
 
 @@||*.bilivideo.com^
 @@||*.xmpush.xiaomi.com^
@@ -966,6 +966,7 @@
 @@||ensighten.com^*/serverComponent.php?$script
 @@||envato.market^|
 @@||eolinker.com^$generichide
+@@||eportal.pmf.uns.ac.rs/app/js/modules/piwik.js$script,domain=uns.ac.rs
 @@||epstore.com/file_includes.php?path=*/pageview.js$script,~third-party
 @@||epubit.com/static/epubit/share/js/share.min.js
 @@||esko.cloud^*_300x600_$~third-party
@@ -1836,6 +1837,7 @@
 @@||paypalobjects.com/tagmgmt/bootstrap.js
 @@||paypalobjects.com/web/*/gAnalytics.js$script,domain=paypal.com
 @@||pbs.twimg.com/ad_img/$image,xmlhttprequest
+@@||pc.wooricard.com/dcpc/js/cmn/nlogger.js$~third-party
 @@||pchome.com.tw/img/js/xpcadshow.js$domain=game735.com
 @@||pchomepay.com.tw/share/js/
 @@||pcoptimizedsettings.com/wp-content/plugins/koko-analytics/$~third-party
@@ -2528,6 +2530,7 @@
 @@||wechatos.net^
 @@||wechatpay.cn^
 @@||wechatpay.com^
+@@||wegame.com.cn/helper/$generichide
 @@||weibo.com/api/weipan/getAds
 @@||weibo.com/share/share.php$generichide
 @@||weightwatchers.com/optimizelyjs/$script,~third-party

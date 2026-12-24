@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-23 20:57:06 +0000
+! Last modified: 2026-12-24 03:45:53 +0000
 ! Expires: 8 hours
-! Rules: 32320
+! Rules: 32331
 
 ###AC_ad
 ###AD_160
@@ -15948,6 +15948,7 @@ alypw.com##.adbkk
 alypw.com##.ceadd
 am5.com##.ad-box-pc-3
 am5.com##.ad-box-right-pc-1
+amasian.tv##.gam-slot-placeholder
 amateur-vids.eu,bestjavporn.com,deepfucks.com,mature.community,milf.community,milf.plus##.happy-footer
 amateur-vids.eu,camgirl-video.com,mature.community,milf.community,milf.plus##.happy-under-player
 amateur8.com###A8-Under-Video
@@ -19078,6 +19079,8 @@ cww.net.cn##.ggbar
 cwyuni.tw###banner > h2
 cwyuni.tw###box34614 > [class^="box-"]
 cwyuni.tw###links-row-1 > div[id^="box"]:not(#box32499):not(#box1026387):not(#box34614)
+cxtvlive.com##.cxa
+cxtvlive.com##.cxa-old
 cyberchef.org###workspace-wrapper > [id][style*="height"] {height: 100%
 cyberciti.biz##.amp-wp-4ed0dd1
 cyberdaily.au###mm-azk560023-zone
@@ -20584,6 +20587,10 @@ fapello.com##.barbie_desktop
 fapello.com##.barbie_mobile
 fapeza.com##.azz_div
 fapeza.com##.navbar-item-sky
+fapfolder.club##.global-promo-banner
+fapfolder.club##a[href^="https://adsbrothermonnk.lat/"]
+fapfolder.club##a[href^="https://undress.cc/"]
+fapfolder.club##a[href^="https://www.kc4xmp9o.com/"]
 fapnado.com##[class^="xpot"]
 fapnado.com,fapnado.xxx##.zpot-horizontal
 fapnado.com,fapnado.xxx##.zpot-vertical
@@ -26611,6 +26618,8 @@ pcauto.com.cn##div[id^="middle_ad_"]
 pcbaby.com.cn###jpopWinBottom
 pcbeta.com#?##wp > div[class][id]:-abp-properties(width: 980px;)
 pcbeta.com#?#div[class]:-abp-properties(/height: (169|171)px;/)
+pcbshopper.com##.textwidget > div[style]:has(> a[rel="sponsored"])
+pcbshopper.com##.well > aside.enhanced-text-widget:has(> div > a[rel="sponsored"])
 pcccp.cn##DIV[id^="xydl"]
 pcdown.net##.bzxz
 pcdown.net##.sort_list > .clearfix:first-child
@@ -29669,6 +29678,7 @@ thebudgetsavvybride.com##.savvy-target
 thebugle.co.za###adz
 theburningplatform.com##[href^="https://libertasbella.com/collections/"]
 thecable.ng##.cableads_mid
+thecanadianpressnews.ca#?#.tnt-content-width-container.emphasis-h3:has-text(Sponsored Content)
 thecanary.co###canaryInTextAd1
 thecanary.co##.in-content-ad
 thecatholictravelguide.com##a[href^="https://www.squaremouth.com/"]
@@ -31172,6 +31182,7 @@ webtools.fineaty.com##div[class*=" hidden-"]:has(.adsbygoogle)
 webtoon.xyz##.c-sidebar
 wed114.cn##.adtwo
 weddingbee.com#@#.ads-top
+weebcentral.com##.relative:has(> a[rel~="sponsored"])
 weebly.com##a[href^="https://www.ebay.com"]
 weekender.com.sg###text-17
 weescorts.com##.bulletinwp-bulletins
