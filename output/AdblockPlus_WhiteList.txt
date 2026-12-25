@@ -2,9 +2,9 @@
 ! Title: AdGuardHome-rules - Adblock Plus browser filter whitelist
 ! Syntax: Adblock Plus browser filter
 ! List type: whitelist
-! Last modified: 2026-12-25 03:28:30 +0000
+! Last modified: 2026-12-25 15:16:46 +0000
 ! Expires: 8 hours
-! Rules: 2668
+! Rules: 2669
 
 @@||*.bilivideo.com^
 @@||*.xmpush.xiaomi.com^
@@ -837,6 +837,7 @@
 @@||dcdirtylaundry.com/cdn-cgi/challenge-platform/$~third-party
 @@||dd.auspost.com.au/tags.js$script,~third-party
 @@||dd.blackhawknetwork.com.first-party-js.datadome.co^$domain=redeem.rewardlink.com
+@@||dd.blackhawknetwork.com/tags.js$script,domain=kegsteakhouse.cashstar.com
 @@||dd.goflink.com.first-party-js.datadome.co^$domain=goflink.com
 @@||dd.jaycar.com.au.first-party-js.datadome.co^$script,third-party,domain=jaycar.com.au
 @@||dd.qa.moneygram.com.first-party-js.datadome.co^$script,xmlhttprequest,domain=moneygram.com
