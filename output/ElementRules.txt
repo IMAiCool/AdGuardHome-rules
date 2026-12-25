@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-25 15:16:58 +0000
+! Last modified: 2026-12-25 20:57:44 +0000
 ! Expires: 8 hours
-! Rules: 32335
+! Rules: 32333
 
 ###AC_ad
 ###AD_160
@@ -5616,7 +5616,6 @@
 ##.ad-notice-small
 ##.ad-observer
 ##.ad-oms
-##.ad-on
 ##.ad-on-top
 ##.ad-one
 ##.ad-other
@@ -16272,7 +16271,7 @@ appleinsider.com#?#div.main-art:has-text(Sponsored Content)
 appleinsider.com,dappradar.com,euroweeklynews.com,metro.co.uk,streamsports99.is,tld-list.com,twitch-tools.rootonline.de,videocardz.com,wccftech.com##[rel*="sponsored"]
 appleinsider.com,passfab.com##.bottom
 appleworld.today###block-26
-appleworld.today,arcadeheroes.com,athleticsillustrated.com,betakit.com,businessaccountingbasics.co.uk,circuitbasics.com,closerweekly.com,coincodecap.com,cozyberries.com,dbknews.com,deshdoaba.com,developer-tech.com,electricbikereport.com,foreverconscious.com,friendsjournal.org,glitched.online,globalgovernancenews.com,intouchweekly.com,jharkhandmirror.net,kashmirreader.com,kkfm.com,levittownnow.com,lifeandstylemag.com,manhuatop.org,marqueesportsnetwork.com,mensjournal.com,nikonrumors.com,ognsc.com,palipost.com,patriotfetch.com,pctechmag.com,postwrestling.com,potatonewstoday.com,prajwaldesai.com,pstribune.com,raspians.com,robinhoodnews.com,rok.guide,rsbnetwork.com,salesforcegeek.in,showbiz411.com,spokesman-recorder.com,sportsspectrum.com,stacyknows.com,supertotobet90.com,teksyndicate.com,thecatholictravelguide.com,thedefensepost.com,theoverclocker.com,theyucatantimes.com,tronweekly.com,ubuntu101.co.za,wakingtimes.com,washingtonmonthly.com,webscrypto.com,wgow.com,wgowam.com,wlevradio.com##.widget_media_image
+appleworld.today,arcadeheroes.com,athleticsillustrated.com,betakit.com,businessaccountingbasics.co.uk,circuitbasics.com,closerweekly.com,coincodecap.com,cozyberries.com,dbknews.com,deshdoaba.com,developer-tech.com,electricbikereport.com,foreverconscious.com,friendsjournal.org,glitched.online,globalgovernancenews.com,greekreporter.com,intouchweekly.com,jharkhandmirror.net,kashmirreader.com,kkfm.com,levittownnow.com,lifeandstylemag.com,manhuatop.org,marqueesportsnetwork.com,mensjournal.com,nikonrumors.com,ognsc.com,palipost.com,patriotfetch.com,pctechmag.com,postwrestling.com,potatonewstoday.com,prajwaldesai.com,pstribune.com,raspians.com,robinhoodnews.com,rok.guide,rsbnetwork.com,salesforcegeek.in,showbiz411.com,spokesman-recorder.com,sportsspectrum.com,stacyknows.com,supertotobet90.com,teksyndicate.com,thecatholictravelguide.com,thedefensepost.com,theoverclocker.com,theyucatantimes.com,tronweekly.com,ubuntu101.co.za,wakingtimes.com,washingtonmonthly.com,webscrypto.com,wgow.com,wgowam.com,wlevradio.com##.widget_media_image
 apponic.com##.ads-container-middle
 apponic.com##.ads-container-top
 apprcn.com##a[href*=".lizhi."]
@@ -17370,6 +17369,8 @@ blix.gg##a[href^="https://partnerbcgame.com/"]
 bljiex.com,cnys.tv,staticfile.link###player_pause
 blockchain.com##a[href^="https://snapmarkets.com/?utm_"]
 blockchair.com#?#.fs-sm.flow:has-text(Sponsored)
+blockchair.com#?#.justify-items-start.flex-col:has-text(Sponsored)
+blockchair.com#?#.mt-md.flow-gap-xs:has-text(Sponsored)
 blog.163.com###blog-163-com-toptips
 blog.163.com###loftertextlinkad
 blog.163.com###r_m163news
@@ -17701,9 +17702,6 @@ bttop.net###top_bottom + div[style="float:left;width:100%;"]
 bucksco.today##.placeholder-block
 budgetbytes.com,ets2.lt,miloserdov.org###custom_html-2
 buildcores.com##li.group\/menu-item:has(a[href="/sponsored"])
-builtbybit.com##.resourceSidebar-belowContent > div > .block:has(.block-container a[href="https://tebex.io/"])
-builtbybit.com##[style="margin-top: 20px; display: flex; justify-content: center;"]
-builtbybit.com##center[style="margin-top: 20px"]
 bukaivip.com##img[onclick]
 bulinews.com##.bulinews-ad
 bundesliga.com###footer-partnerlogo
@@ -18585,8 +18583,7 @@ coderwall.com##._300x250
 codex-resets.com##.sponsor-mobile
 codex-resets.com##.sponsor-rail
 codexiu.cn##.blog-twitter:first-child
-coffeeordie.com##.BannerPromo-desktop
-coffeeordie.com##div.HtmlModule > [href]
+coffeeordie.com##.builder-block > picture
 coin360.com##.GuYYbg
 coin360.com##.b5BiRm
 coin360.com##.y49o7q
@@ -19946,7 +19943,6 @@ duowan.com##.full-banner
 duowan.com##.lolboxapps-qrcode
 duowan.com##.ui-business
 duplichecker.com##[href="https://www.duplichecker.com/gcl"]
-dustinabbott.net##center > a > img
 dutchnews.nl##.small-add-block
 dvdgayonline.com##.aligncenter
 dvdsreleasedates.com###ad-movie
@@ -20028,8 +20024,6 @@ easylearn.baidu.com##.feedback-icon
 easylearn.baidu.com##.vip-banner-cont
 easylife.tw,ettoday.net##.idleAd
 easylife.tw,ez3c.tw,softwarebrother.com##.popup_bottom_block
-easypet.com##.kadence-conversion-inner
-easypet.com##div.kt-inside-inner-col > div.wp-block-kadence-rowlayout
 eater.com##[data-concert="desktop_network_river"]
 eater.com,sbnation.com##[data-concert="frontpage_hero_desktop"]
 eater.com,sbnation.com##[data-concert="medium_rectangle_variable_home"]
@@ -20237,7 +20231,7 @@ enginehub.org##.sponsorbox
 english.mathrubhumi.com##.bg-adBackground
 english.mathrubhumi.com#?#.psd\:px-0.px-\[10px\]:has-text(To advertise here)
 english.nv.ua##.nts-video-wrapper
-english.nv.ua,kyivindependent.com##.nts-ad
+english.nv.ua,kyivindependent.com,mezha.ua##.nts-ad
 enjoy4fun.com###fake-ads-dom
 enorth.com.cn##div[class^="guanggao"]
 enostech.com##[class^="wp-image-41"]
@@ -21149,6 +21143,7 @@ freetetris.org##[style^="display"]:has([onclick][href])
 freethesaurus.com###qk1
 freethesaurus.com###qk2
 freethesaurus.com###qk5
+freetv.studio##.items-center.flex-col:has(> div > [rel~="sponsored"])
 freeuseporn.com###floating-iframe-container
 freeuseporn.com##.featured-links-bar
 freeuseporn.com##.hhzt
@@ -21860,7 +21855,6 @@ greatwuyi.com##.main_ad2
 greekcitytimes.com##.greek-2after-post
 greekcitytimes.com##.greek-2content
 greekreporter.com##.tdi_18
-greekreporter.com##center > p > [href]
 greencarreports.com,motorauthority.com##.adv-spacer
 greenmatters.com##.fBAwDM
 greenxf.com###speed-downloader
@@ -23227,7 +23221,10 @@ interest.co.nz,metasrc.com###sidebar-wrapper
 interestingengineering.com##.Ad_adContainer__XNCwI
 interestingengineering.com##.Ad_ad__hm0Ut
 interestingengineering.com##.t-h-\[280px\]
+interestingengineering.com##.z7MLOa_adContainer
 interestingengineering.com#?#.overline-small:has-text(advertisement)
+interestingengineering.com#?#.t-mb-2.t-text-center:has-text(ADVERT)
+interestingengineering.com#?#.t-pt-3.t-gap-2.t-items-center:has-text(Advert)
 interglot.com,sodapdf.com,stopmalvertising.com##div[style^="width:728px;"]
 interior-hirade.co.jp#@#.ad_bg
 internationalsexguide.nl,usasexguide.nl##.isg_background_border_banner
@@ -26507,6 +26504,8 @@ otomi-games.com##[href^="https://t.trcktr.com/"]
 otomi-games.com,ryuugames.com##[href^="https://aichattings.com/"]
 ottverse.com##.livevideostack-ad
 ourshemales.com##.c-banner
+oursogo.com###wp > .none
+oursogo.com##.mn > .none
 ourworldofenergy.com###sponsors_container
 out.com#@#div[id^="dfp-ad-"]
 outinthepaddock.com.au#@#.topads
@@ -27263,8 +27262,8 @@ portablesoft.org##.rightside > :nth-child(n+2)
 portablesoft.org##.sidebar-box
 portablesoft.org##.sidebar-widget:first-child
 portalmybot.com##a[href^="https://otixer.com/?ref="]
-posemaniacs.com##.h-\[250px\]
 posemaniacs.com##.tabletL\:w-\[728px\]
+posemaniacs.com,pros.lol##.h-\[250px\]
 poshmark.*##div[class^="col-"]:has(> [data-et-prop-promoted_listing_tracking_info])
 post-gazette.com###benn-poll-iframe-container
 post-gazette.com##.pg-mobile-adhesionbanner
@@ -27319,7 +27318,6 @@ price.com.hk###ad0
 price.com.hk###ad5
 price.com.hk,uwants.com##.MFV
 pricecharting.com##.pw-leaderboard
-pricehistoryapp.com##center[class^="min-h-"]
 priceline.com##[class*="ListingCardWrapper"]:has([class*="PromoText"])
 priceline.com##div[data-testid="HTL_NEW_LISTING_CARD_RESP"]:has(a[aria-label*=" Promoted"])
 priceline.com##div[id^="listing-"]:has(span[class*="Promoted"])
@@ -31136,7 +31134,6 @@ weather.com.cn##div[class^="adpos"]
 weather.com.cn##div[id^="adpos"]
 weather.com.cn,wed114.cn#@#.adpic
 weather.us##[class^="dkpw"]
-weatherbug.com##display-ad-widget
 weatherin.org##.banner-desktop-full-width
 weatherin.org##.banner-mobile
 weatheronline.co.uk##.banner_oben
@@ -31404,7 +31401,6 @@ windowsreport.com##div[class^="refmedprd"]
 windowsreport.com##div[class^="refmedprod"]
 windowsreport.com##section.hide-mbl:has(a[href^="https://out.reflectormedia.com/"])
 windowszj.net##.g_slide_title > .feedback
-wings.io##div > [href="https://mechazilla.io"]
 wings.io#?#.form-group center:has-text(Advertisement)
 winporn.com##.cams
 winscp.net##.promo-block
@@ -31513,6 +31509,8 @@ wormate.io###loa831pibur0w4gv
 woshipm.com##.article--heroAd
 woshipm.com##.article-bottomAd
 woshipm.com##.article-topAd
+wowcalc.net##.ad-slot:not([data-ad-position$="-sidebar"])
+wowcalc.net#@#.ad-slot
 wowcher.co.uk##.two-by-two-deal:has(a[href*="src=sponsored_search_"])
 wowhead.com##.blocks
 wpjam.com###wpjam_blog_300x250_1
