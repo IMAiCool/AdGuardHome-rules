@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-26 14:29:58 +0000
+! Last modified: 2026-12-26 19:46:40 +0000
 ! Expires: 8 hours
-! Rules: 32332
+! Rules: 32334
 
 ###AC_ad
 ###AD_160
@@ -19076,6 +19076,7 @@ cyberchef.org###workspace-wrapper > [id][style*="height"] {height: 100%
 cyberciti.biz##.amp-wp-4ed0dd1
 cyberdaily.au###mm-azk560023-zone
 cyberdaily.au,investordaily.com.au##.b-topLeaderboard
+cyberinsider.com##.mai-notice
 cybernews.com##.ad-campaign__aside
 cybernews.com##.bitdefender-campaign
 cybernews.com##.partner-content-block
@@ -21197,6 +21198,7 @@ futbin.com##.fb-ad-placement
 futbol24.com##.adv2
 futbol24.com##.rek
 futurecurrencyforecast.com##.cwc-tor-widget
+futurism.com##.mgid-container
 fux.com,pornerbros.com,porntube.com,tubedupe.com##.sponsored
 fuyang.net###portal_block_474
 fuyang.net###portal_block_502
