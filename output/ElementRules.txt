@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-27 02:56:19 +0000
+! Last modified: 2026-12-27 14:53:44 +0000
 ! Expires: 8 hours
-! Rules: 32334
+! Rules: 32335
 
 ###AC_ad
 ###AD_160
@@ -24659,6 +24659,7 @@ loverslab.com##.ll_adblock
 loverslab.com##[href^="https://candy.ai/characters/new"]
 loveshang.com##div[class^="float-ad-"]
 lowcarbtips.org##.wp-block-image.size-full
+lowendspirit.com##.LesOffersPanel
 lowes.com###lws_hp_recommendations_belowimage_1
 lowes.com##.carousel-item:has(.sponsored-tag)
 lowes.com##.lws_pdp_recommendations_southdeep
