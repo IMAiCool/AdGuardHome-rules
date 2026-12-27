@@ -1,8 +1,8 @@
 ! Title: AdGuardHome-rules - element and scriptlet rules
 ! Type: mixed extension-specific element rules
-! Last modified: 2026-12-27 14:53:44 +0000
+! Last modified: 2026-12-27 20:13:48 +0000
 ! Expires: 8 hours
-! Rules: 32335
+! Rules: 32338
 
 ###AC_ad
 ###AD_160
@@ -4454,6 +4454,7 @@
 ###wp-insert-ad-widget-1
 ###wp-topAds
 ###wpgtr_stickyads_textcss_container
+###wrapA .ad-banner
 ###wrapAd
 ###wrapAdRight
 ###wrapCommentAd
@@ -14299,7 +14300,6 @@
 ##a[href^="javascript:gl012"] + img
 ##a[id][href*="/?aff="]
 ##a[id][href*="/?register="]
-##a[onclick$="'clicked', 'ad');"]
 ##a[onclick*="/dasp.php?a="]
 ##a[onclick*="open"] > img[src*=".dailygn.com/"]
 ##a[onclick^="window.location.replace('https://random-affiliate.atimaze.com/"]
@@ -18869,6 +18869,9 @@ creativecow.net##.cowtracks-sidebar-with-cache-busting
 creativecow.net##.cowtracks-target
 creativeuncut.com##.abox-s_i
 creativeuncut.com##.abox-s_i2
+creazilla.com##[style^="display:block;position:relative;width:728px"]
+creazilla.com##div[style^="position"][style*="min-height"][style*="0px"]
+creazilla.com##div[style^="width"]:has(> div > [style^="position: relative; width: 300px; max-width: 300px; height: 250px;"])
 creepypasta.com##center:has(+
 cricbuzz.com##.cbz-leaderboard-banner
 cricket.com.au##.w-sponsors
